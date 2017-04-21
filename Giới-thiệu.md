@@ -26,7 +26,9 @@ Công nghệ NFV cho phép ta tách biệt các hàm chức năng mạng (Networ
 
 Tháng 10-2012, tại hội nghị SDN and OpenFlow World Congress diễn ra tại Darmstadt (Đức), ETSI ISG NFV đã công bố sách trắng đầu tiên về NFV. Từ đó đến nay, nhóm nghiên cứu của ETSI đã tiếp tục cho ra đời những tài liệu đặc tả chuyên sâu hơn về NFV, bao gồm các định nghĩa về thuật ngữ tiêu chuẩn, các ứng dụng, mô hình kiến trúc tổng quát,... Chúng đã trở thành những tài liệu tham khảo chuẩn về một mô hình NFV cho cả các nhà phát triển và nhà cung cấp dịch vụ ứng dụng NFV.
 
-Tiêu chí so sánh	Hạ tầng mạng truyền thống	Ứng dụng NFV
+Tiêu chí so sánh	
+***
+Hạ tầng mạng truyền thống	Ứng dụng NFV
 Chi phí phần cứng	Chi phí cao hơn do phải mua cả giải pháp của từng hãng phần cứng chuyên biệt.	Chi phí thấp hơn do chỉ sử dụng phần cứng phổ thông còn phần mềm hoàn toàn chủ động được, đồng thời tận dụng được tối đa hiệu suất phần cứng.
 Khả năng điều khiển luồng traffic	Khó, phức tạp.	Dễ dàng, linh động hơn, đặc biệt là nếu được kết hợp với công nghệ Software-defined Network.
 Khả năng tùy biến, mở rộng, thay thế.	Khó khăn do phụ thuộc hoàn toàn vào hãng phần cứng. Khi cần thay thế thì phải thay thế toàn bộ.	Dễ dàng do tất cả đều được thiết kế theo dạng module.
@@ -71,56 +73,59 @@ Virtualisation of Content Delivery Networks: giúp các nhà cung cấp dịch v
 ![image alt text]({{ site.url }}/public/QoJjYCYO0CEhE5KKE7fQ_img_2.png)
 
 Fixed Access Network Functions Virtualisation: việc ứng dụng NFV sẽ tối ưu tài nguyên kết nối đường truyển bằng cách tăng hiệu năng, giảm tiêu thụ năng lượng tại các Network Node trên đường truyền. Đồng thời, việc ứng dụng NFV còn mở ra khả năng chia sẻ tài nguyên này giữa các nhà cung cấp dịch vụ với nhau giúp giảm chi phí và tăng khả năng tận dụng tài nguyên.
+
 Trong môi trường thực tế tại Việt Nam, nhóm nghiên cứu nhận thấy việc ứng dụng NFV vào thực tiễn có thể giải quyết các bài toán cụ thể sau đây:
 
-Đối với các nhà cung cấp dịch vụ Internet và viễn thông như Viettel, VNPT, FPT, CMC,...
+* Đối với các nhà cung cấp dịch vụ Internet và viễn thông như Viettel, VNPT, FPT, CMC,...
 
-Ảo hóa hạ tầng mạng Mobile Core Network, IMS và Mobile Base Station kết hợp với công nghệ SDN: triển khai, quản lý các dịch vụ viễn thông di động dễ dàng, nhanh chóng, linh hoạt và tối ưu hơn trên nền hạ tầng phần cứng COTS (Commercial off the Shell).
+* * Ảo hóa hạ tầng mạng Mobile Core Network, IMS và Mobile Base Station kết hợp với công nghệ SDN: triển khai, quản lý các dịch vụ viễn thông di động dễ dàng, nhanh chóng, linh hoạt và tối ưu hơn trên nền hạ tầng phần cứng COTS (Commercial off the Shell).
 
-Fixed Access Network Functions Virtualisation: Tối ưu hóa việc truyển dẫn cũng như cắt giảm chi phí nếu có thể chia sẻ tài nguyên về hạ tầng kết nối với nhau.
+* * Fixed Access Network Functions Virtualisation: Tối ưu hóa việc truyển dẫn cũng như cắt giảm chi phí nếu có thể chia sẻ tài nguyên về hạ tầng kết nối với nhau.
 
-Virtualisation of Home Enviroment: quản lý tốt hơn dịch vụ Internet, Thoại, Truyền hình Internet đến người dùng. Cắt giảm chi phí triển khai, bảo trì, sửa chữa, đào tạo con người cho các thiết bị ở tại nhà khách hàng.
+* * Virtualisation of Home Enviroment: quản lý tốt hơn dịch vụ Internet, Thoại, Truyền hình Internet đến người dùng. Cắt giảm chi phí triển khai, bảo trì, sửa chữa, đào tạo con người cho các thiết bị ở tại nhà khách hàng.
 
-Các công ty kinh doanh nội dung số đa phương tiện như: VNG, FilmPlus, K+,...
+* Các công ty kinh doanh nội dung số đa phương tiện như: VNG, FilmPlus, K+,...
 
-CDN: tối ưu việc xây dựng hạ tầng CDN cho dịch vụ của mình.
+* * CDN: tối ưu việc xây dựng hạ tầng CDN cho dịch vụ của mình.
 
-Sử dụng VNF as a Service như: Load balance, Firewall của các nhà cung cấp dịch vụ khác.
+* * Sử dụng VNF as a Service như: Load balance, Firewall của các nhà cung cấp dịch vụ khác.
 
-Đối với các công ty cung cấp **hosting/public cloud **như: Vinahost, Vinadata, CMC, vHost,….
+* Đối với các công ty cung cấp **hosting/public cloud **như: Vinahost, Vinadata, CMC, vHost,….
 
-NFVIaaS hoặc Virtual Network Platform as a Service: xây dựng cloud để cho các nhà cung cấp dịch vụ sử dụng để họ tự xây dựng dịch vụ mạng của riêng mình.
+* * NFVIaaS hoặc Virtual Network Platform as a Service: xây dựng cloud để cho các nhà cung cấp dịch vụ sử dụng để họ tự xây dựng dịch vụ mạng của riêng mình.
 
-VNF as a Service cung cấp dịch vụ mạng như: Load balance, Firewall,... cho các doanh nghiệp khác.
+* * VNF as a Service cung cấp dịch vụ mạng như: Load balance, Firewall,... cho các doanh nghiệp khác.
 
 # Xu thế trong tương lai gần
 
 Theo hãng phân tích IHS Infonetics, thị trường (NFV) sẽ tăng trưởng từ $2.3 tỉ trong năm 2015 lên đến $11.6 tỉ vào năm 2019. Nhận thức được những vấn đề tồn đọng cũng như những lợi ích mà NFV mang lại, hiện đã và đang có rất nhiều hãng công nghệ, viện nghiên cứu, trường đại học lớn đầu tư vào các giải pháp NFV:
 
-Về hướng nghiên cứu các tiêu chuẩn, đặc tả: Viện Tiêu chuẩn Viễn thông Châu Âu (European Telecommunications Standards Institute - ETSI), 3GPP,... đã đưa ra các sách trắng và tài liệu đặc tả nhằm tạo nên bộ khung để các công ty, cộng đồng nguồn mở xây dựng các dự án của riêng mình và có thể liên kết chúng với nhau.
+* Về hướng nghiên cứu các tiêu chuẩn, đặc tả: Viện Tiêu chuẩn Viễn thông Châu Âu (European Telecommunications Standards Institute - ETSI), 3GPP,... đã đưa ra các sách trắng và tài liệu đặc tả nhằm tạo nên bộ khung để các công ty, cộng đồng nguồn mở xây dựng các dự án của riêng mình và có thể liên kết chúng với nhau.
 
-Về hướng phát triển các sản phẩm, giải pháp NFV:
+* Về hướng phát triển các sản phẩm, giải pháp NFV:
 
-Các dự án nguồn mở như: OPNFV, OpenSMano, OpenBaton,...
+* * Các dự án nguồn mở như: OPNFV, OpenSMano, OpenBaton,...
 
-Các sản phẩm thương mại như: Red Hat, Mirantis, VMWare NSX,...
+* * Các sản phẩm thương mại như: Red Hat, Mirantis, VMWare NSX,...
 
-Về hướng ứng dụng trong hoạt động kinh doanh (một số use case tiêu biểu):
+* Về hướng ứng dụng trong hoạt động kinh doanh (một số use case tiêu biểu):
 
-Việc triển khai hệ thống 5G của SK Telecom (Hàn Quốc)
+* * Việc triển khai hệ thống 5G của SK Telecom (Hàn Quốc)
 
-Quá trình chuyển đổi hạ tầng mạng của AT&T (Mỹ)
+* * Quá trình chuyển đổi hạ tầng mạng của AT&T (Mỹ)
 
 # Tham khảo
 
-NFV Whitepaper 2012, 2013, 2014 - ETSI
+* NFV Whitepaper 2012, 2013, 2014 - ETSI
 
-Bài phỏng vấn của Openstack.org với đại diện của SK Telecom 2/2016 http://superuser.openstack.org/articles/how-openstack-is-helping-sk-telecom-roll-out-the-next-5g-lte-network
+* Bài phỏng vấn của Openstack.org với đại diện của SK Telecom 2/2016 
+http://superuser.openstack.org/articles/how-openstack-is-helping-sk-telecom-roll-out-the-next-5g-lte-network
 
-Viettel đang gấp rút triển khai mạng 5G trên cả nước http://vneconomy.vn/cuoc-song-so/viettel-dang-gap-rut-trien-khai-mang-4g-tren-ca-nuoc-20170224024715453.htm
+* Viettel đang gấp rút triển khai mạng 5G trên cả nước 
+http://vneconomy.vn/cuoc-song-so/viettel-dang-gap-rut-trien-khai-mang-4g-tren-ca-nuoc-20170224024715453.htm
 
-A network build in software - AT&T
-
+* A network build in software - AT&T
 http://about.att.com/innovation/sdn
 
-NFV and SDN spend set to hit $157B by 2020 http://www.rcrwireless.com/20150917/telecom-software/nfv-and-sdn-spend-set-to-hit-157b-by-2020-tag2
+* NFV and SDN spend set to hit $157B by 2020 
+http://www.rcrwireless.com/20150917/telecom-software/nfv-and-sdn-spend-set-to-hit-157b-by-2020-tag2
