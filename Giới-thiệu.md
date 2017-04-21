@@ -26,17 +26,16 @@ Công nghệ NFV cho phép ta tách biệt các hàm chức năng mạng (Networ
 
 Tháng 10-2012, tại hội nghị SDN and OpenFlow World Congress diễn ra tại Darmstadt (Đức), ETSI ISG NFV đã công bố sách trắng đầu tiên về NFV. Từ đó đến nay, nhóm nghiên cứu của ETSI đã tiếp tục cho ra đời những tài liệu đặc tả chuyên sâu hơn về NFV, bao gồm các định nghĩa về thuật ngữ tiêu chuẩn, các ứng dụng, mô hình kiến trúc tổng quát,... Chúng đã trở thành những tài liệu tham khảo chuẩn về một mô hình NFV cho cả các nhà phát triển và nhà cung cấp dịch vụ ứng dụng NFV.
 
-Tiêu chí so sánh	
-***
-Hạ tầng mạng truyền thống	Ứng dụng NFV
-Chi phí phần cứng	Chi phí cao hơn do phải mua cả giải pháp của từng hãng phần cứng chuyên biệt.	Chi phí thấp hơn do chỉ sử dụng phần cứng phổ thông còn phần mềm hoàn toàn chủ động được, đồng thời tận dụng được tối đa hiệu suất phần cứng.
-Khả năng điều khiển luồng traffic	Khó, phức tạp.	Dễ dàng, linh động hơn, đặc biệt là nếu được kết hợp với công nghệ Software-defined Network.
-Khả năng tùy biến, mở rộng, thay thế.	Khó khăn do phụ thuộc hoàn toàn vào hãng phần cứng. Khi cần thay thế thì phải thay thế toàn bộ.	Dễ dàng do tất cả đều được thiết kế theo dạng module.
-Khả năng nâng cấp	Thấp. Tốc độ cập nhật phần mềm trên các thiết bị phần cứng thường chậm và phụ thuộc nhiều vào hãng sản xuất.	Cao. Tốc độ cập nhật phần mềm nhanh, do cơ chế nguồn mở và có nhiều hãng cung cấp phần mềm điều khiển.
-Hệ sinh thái	Nhỏ, bó buộc theo giải pháp của từng hãng.	Rộng, dễ dàng tương tác với các thành phần của các hãng khác thông qua các chuẩn giao tiếp chung được ETSI đặt ra.
-Độ ổn định	Cao	Thấp (nhưng sẽ tăng dần trong tương lai)
-Khả năng tự động mở rộng khi lưu lượng truy cập tăng	Không	Có
-Yêu cầu về trình độ nhân sự	Vừa phải	Đòi hỏi nhân sự có chuyên môn cao
+| Tiêu chí so sánh  | Hạ tầng mạng truyền thống  | Ứng dụng NFV |
+| ----------------  | -------------------------  | ------------ |
+| Chi phí phần cứng  | Chi phí cao hơn do phải mua cả giải pháp của từng hãng phần cứng chuyên biệt.  | Chi phí thấp hơn do chỉ sử dụng phần cứng phổ thông còn phần mềm hoàn toàn chủ động được, đồng thời tận dụng được tối đa hiệu suất phần cứng. |
+| Khả năng điều khiển luồng traffic  | Khó, phức tạp.  | Dễ dàng, linh động hơn, đặc biệt là nếu được kết hợp với công nghệ Software-defined Network. |
+| Khả năng tùy biến, mở rộng, thay thế.  | Khó khăn do phụ thuộc hoàn toàn vào hãng phần cứng.  | Khi cần thay thế thì phải thay thế toàn bộ.	Dễ dàng do tất cả đều được thiết kế theo dạng module. |
+| Khả năng nâng cấp  | Thấp. Tốc độ cập nhật phần mềm trên các thiết bị phần cứng thường chậm và phụ thuộc nhiều vào hãng sản xuất.  | Cao. Tốc độ cập nhật phần mềm nhanh, do cơ chế nguồn mở và có nhiều hãng cung cấp phần mềm điều khiển. |
+| Hệ sinh thái  | Nhỏ, bó buộc theo giải pháp của từng hãng.  | Rộng, dễ dàng tương tác với các thành phần của các hãng khác thông qua các chuẩn giao tiếp chung được ETSI đặt ra. |
+| Độ ổn định  | Cao  | Thấp (nhưng sẽ tăng dần trong tương lai) |
+| Khả năng tự động mở rộng khi lưu lượng truy cập tăng  | Không  | Có |
+| Yêu cầu về trình độ nhân sự  | Vừa phải  | Đòi hỏi nhân sự có chuyên môn cao |
     *Bảng so sánh giữa NFV và hạ tầng mạng truyền thống*
 
 # Lợi ích của NFV
@@ -50,6 +49,7 @@ Ta hãy cùng điểm qua một số lợi ích mà NFV mang lại:
 * Đơn giản hóa việc quản trị: Thông qua các hàm API, quản trị viên hệ thống có thể kiểm soát luồng dữ liệu, tài nguyên hệ thống một cách dễ dàng, linh động và tập trung.
 
 * Linh hoạt trong việc đáp ứng lưu lượng băng thông: Hệ thống có thể tự động khởi tạo thêm các chức năng mạng để khi lưu lượng băng thông tăng đột biến, đáp ứng được nhu cầu người dùng. Ngược lại, hệ thống cũng có thể dễ dàng thu hẹp các chức năng mạng lại khi lượng tải thấp, giúp tiết kiệm tài nguyên và điện năng tiêu thụ.
+
 
 Từ những lợi ích trên, ETSI đã đề xuất ra một số use-case cụ thể như sau:
 
@@ -72,6 +72,7 @@ Từ những lợi ích trên, ETSI đã đề xuất ra một số use-case c�
 ![](https://github.com/nduytg/Luan-van-NFV/blob/master/public/QoJjYCYO0CEhE5KKE7fQ_img_2.png)
 
 * Fixed Access Network Functions Virtualisation: việc ứng dụng NFV sẽ tối ưu tài nguyên kết nối đường truyển bằng cách tăng hiệu năng, giảm tiêu thụ năng lượng tại các Network Node trên đường truyền. Đồng thời, việc ứng dụng NFV còn mở ra khả năng chia sẻ tài nguyên này giữa các nhà cung cấp dịch vụ với nhau giúp giảm chi phí và tăng khả năng tận dụng tài nguyên.
+
 
 Trong môi trường thực tế tại Việt Nam, nhóm nghiên cứu nhận thấy việc ứng dụng NFV vào thực tiễn có thể giải quyết các bài toán cụ thể sau đây:
 
