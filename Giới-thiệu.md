@@ -37,7 +37,8 @@ Tháng 10-2012, tại hội nghị SDN and OpenFlow World Congress diễn ra t�
 | Khả năng tự động mở rộng khi lưu lượng truy cập tăng  | Không  | Có |
 | Yêu cầu về trình độ nhân sự  | Vừa phải  | Đòi hỏi nhân sự có chuyên môn cao |
 
-               _Bảng so sánh giữa NFV và hạ tầng mạng truyền thống_
+
+               Bảng so sánh giữa NFV và hạ tầng mạng truyền thống
 
 # Lợi ích của NFV
 
