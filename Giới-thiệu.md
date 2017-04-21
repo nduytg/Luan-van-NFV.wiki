@@ -43,58 +43,57 @@ Yêu cầu về trình độ nhân sự	Vừa phải	Đòi hỏi nhân sự có 
 
 Ta hãy cùng điểm qua một số lợi ích mà NFV mang lại:
 
-**Triển khai các dịch vụ mạng một cách nhanh chóng: **Đây là một trong những ưu điểm quan trọng nhất của NFV. Nhờ tận dụng công nghệ ảo hóa và điện toán đám mây, các kỹ sư có thể triển khai các dịch vụ mạng (Network Service) chỉ trong vòng vài giờ so với nhiều ngày như hiện nay. Điều này đồng nghĩa với việc ta có thể giảm thời gian đưa sản phẩm/dịch vụ mới ra thị trường, tăng tính cạnh tranh cho doanh nghiệp.
+* Triển khai các dịch vụ mạng một cách nhanh chóng: Đây là một trong những ưu điểm quan trọng nhất của NFV. Nhờ tận dụng công nghệ ảo hóa và điện toán đám mây, các kỹ sư có thể triển khai các dịch vụ mạng (Network Service) chỉ trong vòng vài giờ so với nhiều ngày như hiện nay. Điều này đồng nghĩa với việc ta có thể giảm thời gian đưa sản phẩm/dịch vụ mới ra thị trường, tăng tính cạnh tranh cho doanh nghiệp.
 
-Tận dụng tối đa hạ tầng phần cứng:** **Nhờ tận dụng công nghệ ảo hóa, một hạ tầng mạng vật lý có thể chứa nhiều hạ tầng mạng ảo trên nó. Từ đó, ta có thể phục vụ được nhiều khách hàng khác nhau cũng như tiết kiệm được đáng kể chi phí đầu tư và duy trì hoạt động. Bên cạnh đó, đội ngũ quản trị còn có thể tạo nên những môi trường thử nghiệm để huấn luyện nhân viên song song với các môi trường dịch vụ thật đang hoạt động.
+* Tận dụng tối đa hạ tầng phần cứng: Nhờ tận dụng công nghệ ảo hóa, một hạ tầng mạng vật lý có thể chứa nhiều hạ tầng mạng ảo trên nó. Từ đó, ta có thể phục vụ được nhiều khách hàng khác nhau cũng như tiết kiệm được đáng kể chi phí đầu tư và duy trì hoạt động. Bên cạnh đó, đội ngũ quản trị còn có thể tạo nên những môi trường thử nghiệm để huấn luyện nhân viên song song với các môi trường dịch vụ thật đang hoạt động.
 
-Đơn giản hóa việc quản trị: Thông qua các hàm API, quản trị viên hệ thống có thể kiểm soát luồng dữ liệu, tài nguyên hệ thống một cách dễ dàng, linh động và tập trung.
+* Đơn giản hóa việc quản trị: Thông qua các hàm API, quản trị viên hệ thống có thể kiểm soát luồng dữ liệu, tài nguyên hệ thống một cách dễ dàng, linh động và tập trung.
 
-**Linh hoạt trong việc đáp ứng lưu lượng băng thông: **Hệ thống có thể tự động khởi tạo thêm các chức năng mạng để khi lưu lượng băng thông tăng đột biến, đáp ứng được nhu cầu người dùng. Ngược lại, hệ thống cũng có thể dễ dàng thu hẹp các chức năng mạng lại khi lượng tải thấp, giúp tiết kiệm tài nguyên và điện năng tiêu thụ.
+* Linh hoạt trong việc đáp ứng lưu lượng băng thông: Hệ thống có thể tự động khởi tạo thêm các chức năng mạng để khi lưu lượng băng thông tăng đột biến, đáp ứng được nhu cầu người dùng. Ngược lại, hệ thống cũng có thể dễ dàng thu hẹp các chức năng mạng lại khi lượng tải thấp, giúp tiết kiệm tài nguyên và điện năng tiêu thụ.
 
 Từ những lợi ích trên, ETSI đã đề xuất ra một số use-case cụ thể như sau:
 
-![image alt text]({{ site.url }}/public/QoJjYCYO0CEhE5KKE7fQ_img_1.png)
+![Một số usecase đề xuất của ETSI](https://github.com/nduytg/Luan-van-NFV/blob/master/public/QoJjYCYO0CEhE5KKE7fQ_img_1.png)
 
-  *Một số usecase tiêu biểu của NFV*
-NFVI as a Service: các Service Provider cung cấp hạ tầng ảo hóa chức năng mạng (NFV Infrastructure) của mình cho các Service Provider khác sử dụng lại như một dịch vụ điện toán đám mây theo mô hình IaaS (Infrastructure as a Service).
+* NFVI as a Service: các Service Provider cung cấp hạ tầng ảo hóa chức năng mạng (NFV Infrastructure) của mình cho các Service Provider khác sử dụng lại như một dịch vụ điện toán đám mây theo mô hình IaaS (Infrastructure as a Service).
 
-VNF as a Service: các Service Provider sẽ cung cấp các chức năng mạng dưới dạng điện toán đám mây theo mô hình SaaS (Software as a Service) cho các doanh nghiệp. Điều này giúp các doanh nghiệp thay thế cắt giảm chi phí đầu tư, vận hành, bảo dưỡng các thiết bị mạng như Router, Firewall, IPS,... cho hệ thống nội bộ của mình.
+* VNF as a Service: các Service Provider sẽ cung cấp các chức năng mạng dưới dạng điện toán đám mây theo mô hình SaaS (Software as a Service) cho các doanh nghiệp. Điều này giúp các doanh nghiệp thay thế cắt giảm chi phí đầu tư, vận hành, bảo dưỡng các thiết bị mạng như Router, Firewall, IPS,... cho hệ thống nội bộ của mình.
 
-Virtual Network Platform as a Service: Service Provider cung cấp hạ tầng và các ứng dụng theo mô điện toán đám mây PaaS (Platform as a Service) để doanh nghiệp tự triển khai ứng dụng mạng cho riêng mình.
+* Virtual Network Platform as a Service: Service Provider cung cấp hạ tầng và các ứng dụng theo mô điện toán đám mây PaaS (Platform as a Service) để doanh nghiệp tự triển khai ứng dụng mạng cho riêng mình.
 
-VNF Forwarding Graphs: Service Provider kết nối các VNFs thông qua các kết nối luận lí giữa các VNFs, các kết nối vật lý giữa các máy vật lý host các VNFs và kết nối VNFs với các PNFs (Physical Network Function) để tạo thành một dịch vụ mạng (Network Service) hoàn chỉnh.
+* VNF Forwarding Graphs: Service Provider kết nối các VNFs thông qua các kết nối luận lí giữa các VNFs, các kết nối vật lý giữa các máy vật lý host các VNFs và kết nối VNFs với các PNFs (Physical Network Function) để tạo thành một dịch vụ mạng (Network Service) hoàn chỉnh.
 
-Virtualisation of Mobile Core Network, IMS and Mobile Base Station:: Cho phép các nhà mạng viễn thông/di động ảo hóa hạ tầng của mình, từ đó giảm chi phí, tăng hiệu suất, tăng tính sẵn sàng, linh hoạt cho hệ thống.
+* Virtualisation of Mobile Core Network, IMS and Mobile Base Station:: Cho phép các nhà mạng viễn thông/di động ảo hóa hạ tầng của mình, từ đó giảm chi phí, tăng hiệu suất, tăng tính sẵn sàng, linh hoạt cho hệ thống.
 
-Virtualisation of Home Enviroment: Nhà cung cấp dịch vụ có thể ảo hóa một phần hoặc toàn bộ các thiết bị thu nhận/giải mã tín hiệu (Residental Gateway như Router hay Setup Box như đầu thu truyền hình Internet) tại nhà của người sử dụng. Người sử dụng cuối không còn cần phải quan tâm đến các bước cấu hình phức tạp cũng như quan tâm bảo dưỡng các thiết bị thu nhận/giải mã tín hiệu của các dịch vụ như Internet, Thoại, Truyền hình Internet,...
+* Virtualisation of Home Enviroment: Nhà cung cấp dịch vụ có thể ảo hóa một phần hoặc toàn bộ các thiết bị thu nhận/giải mã tín hiệu (Residental Gateway như Router hay Setup Box như đầu thu truyền hình Internet) tại nhà của người sử dụng. Người sử dụng cuối không còn cần phải quan tâm đến các bước cấu hình phức tạp cũng như quan tâm bảo dưỡng các thiết bị thu nhận/giải mã tín hiệu của các dịch vụ như Internet, Thoại, Truyền hình Internet,...
 
-Virtualisation of Content Delivery Networks: giúp các nhà cung cấp dịch vụ ảo hóa toàn bộ các thành phần của một hệ thống CDN (CDN controller và các cache nodes) và điều chỉnh luồng dữ liệu thích hợp.
+* Virtualisation of Content Delivery Networks: giúp các nhà cung cấp dịch vụ ảo hóa toàn bộ các thành phần của một hệ thống CDN (CDN controller và các cache nodes) và điều chỉnh luồng dữ liệu thích hợp.
 
-![image alt text]({{ site.url }}/public/QoJjYCYO0CEhE5KKE7fQ_img_2.png)
+![](https://github.com/nduytg/Luan-van-NFV/blob/master/public/QoJjYCYO0CEhE5KKE7fQ_img_2.png)
 
-Fixed Access Network Functions Virtualisation: việc ứng dụng NFV sẽ tối ưu tài nguyên kết nối đường truyển bằng cách tăng hiệu năng, giảm tiêu thụ năng lượng tại các Network Node trên đường truyền. Đồng thời, việc ứng dụng NFV còn mở ra khả năng chia sẻ tài nguyên này giữa các nhà cung cấp dịch vụ với nhau giúp giảm chi phí và tăng khả năng tận dụng tài nguyên.
+* Fixed Access Network Functions Virtualisation: việc ứng dụng NFV sẽ tối ưu tài nguyên kết nối đường truyển bằng cách tăng hiệu năng, giảm tiêu thụ năng lượng tại các Network Node trên đường truyền. Đồng thời, việc ứng dụng NFV còn mở ra khả năng chia sẻ tài nguyên này giữa các nhà cung cấp dịch vụ với nhau giúp giảm chi phí và tăng khả năng tận dụng tài nguyên.
 
 Trong môi trường thực tế tại Việt Nam, nhóm nghiên cứu nhận thấy việc ứng dụng NFV vào thực tiễn có thể giải quyết các bài toán cụ thể sau đây:
 
 * Đối với các nhà cung cấp dịch vụ Internet và viễn thông như Viettel, VNPT, FPT, CMC,...
 
-* * Ảo hóa hạ tầng mạng Mobile Core Network, IMS và Mobile Base Station kết hợp với công nghệ SDN: triển khai, quản lý các dịch vụ viễn thông di động dễ dàng, nhanh chóng, linh hoạt và tối ưu hơn trên nền hạ tầng phần cứng COTS (Commercial off the Shell).
+  * Ảo hóa hạ tầng mạng Mobile Core Network, IMS và Mobile Base Station kết hợp với công nghệ SDN: triển khai, quản lý các dịch vụ viễn thông di động dễ dàng, nhanh chóng, linh hoạt và tối ưu hơn trên nền hạ tầng phần cứng COTS (Commercial off the Shell).
 
-* * Fixed Access Network Functions Virtualisation: Tối ưu hóa việc truyển dẫn cũng như cắt giảm chi phí nếu có thể chia sẻ tài nguyên về hạ tầng kết nối với nhau.
+  * Fixed Access Network Functions Virtualisation: Tối ưu hóa việc truyển dẫn cũng như cắt giảm chi phí nếu có thể chia sẻ tài nguyên về hạ tầng kết nối với nhau.
 
-* * Virtualisation of Home Enviroment: quản lý tốt hơn dịch vụ Internet, Thoại, Truyền hình Internet đến người dùng. Cắt giảm chi phí triển khai, bảo trì, sửa chữa, đào tạo con người cho các thiết bị ở tại nhà khách hàng.
+  * Virtualisation of Home Enviroment: quản lý tốt hơn dịch vụ Internet, Thoại, Truyền hình Internet đến người dùng. Cắt giảm chi phí triển khai, bảo trì, sửa chữa, đào tạo con người cho các thiết bị ở tại nhà khách hàng.
 
 * Các công ty kinh doanh nội dung số đa phương tiện như: VNG, FilmPlus, K+,...
 
-* * CDN: tối ưu việc xây dựng hạ tầng CDN cho dịch vụ của mình.
+  * CDN: tối ưu việc xây dựng hạ tầng CDN cho dịch vụ của mình.
 
-* * Sử dụng VNF as a Service như: Load balance, Firewall của các nhà cung cấp dịch vụ khác.
+  * Sử dụng VNF as a Service như: Load balance, Firewall của các nhà cung cấp dịch vụ khác.
 
 * Đối với các công ty cung cấp **hosting/public cloud **như: Vinahost, Vinadata, CMC, vHost,….
 
-* * NFVIaaS hoặc Virtual Network Platform as a Service: xây dựng cloud để cho các nhà cung cấp dịch vụ sử dụng để họ tự xây dựng dịch vụ mạng của riêng mình.
+  * NFVIaaS hoặc Virtual Network Platform as a Service: xây dựng cloud để cho các nhà cung cấp dịch vụ sử dụng để họ tự xây dựng dịch vụ mạng của riêng mình.
 
-* * VNF as a Service cung cấp dịch vụ mạng như: Load balance, Firewall,... cho các doanh nghiệp khác.
+  * VNF as a Service cung cấp dịch vụ mạng như: Load balance, Firewall,... cho các doanh nghiệp khác.
 
 # Xu thế trong tương lai gần
 
@@ -104,15 +103,15 @@ Theo hãng phân tích IHS Infonetics, thị trường (NFV) sẽ tăng trưởn
 
 * Về hướng phát triển các sản phẩm, giải pháp NFV:
 
-* * Các dự án nguồn mở như: OPNFV, OpenSMano, OpenBaton,...
+  * Các dự án nguồn mở như: OPNFV, OpenSMano, OpenBaton,...
 
-* * Các sản phẩm thương mại như: Red Hat, Mirantis, VMWare NSX,...
+  * Các sản phẩm thương mại như: Red Hat, Mirantis, VMWare NSX,...
 
 * Về hướng ứng dụng trong hoạt động kinh doanh (một số use case tiêu biểu):
 
-* * Việc triển khai hệ thống 5G của SK Telecom (Hàn Quốc)
+  * Việc triển khai hệ thống 5G của SK Telecom (Hàn Quốc)
 
-* * Quá trình chuyển đổi hạ tầng mạng của AT&T (Mỹ)
+  * Quá trình chuyển đổi hạ tầng mạng của AT&T (Mỹ)
 
 # Tham khảo
 
