@@ -12,7 +12,7 @@ Trong thời đại hiện nay, sự ra đời của các công nghệ mới nh�
 
 ![Nhu cầu của các stakeholders](https://github.com/nduytg/Luan-van-NFV/blob/master/public/QoJjYCYO0CEhE5KKE7fQ_img_0.jpg)
 
-> Vậy thì liệu có cách nào để giải quyết được bài toán trên hay không?
+> **_Vậy thì liệu có cách nào để giải quyết được bài toán trên hay không?_**
 
 Câu trả lời là có. Giải pháp ở đây chính là ứng dụngcông nghệ ảo hóa (Virtualization) vào hạ tầng mạng trong các Datacenter, các Network Node trên đường truyền và tại nhà của người dùng cuối bằng công nghệ **Ảo hóa Chức năng Mạng (Network Function Virtualization - NFV)**.
 
@@ -36,7 +36,8 @@ Tháng 10-2012, tại hội nghị SDN and OpenFlow World Congress diễn ra t�
 | Độ ổn định  | Cao  | Thấp (nhưng sẽ tăng dần trong tương lai) |
 | Khả năng tự động mở rộng khi lưu lượng truy cập tăng  | Không  | Có |
 | Yêu cầu về trình độ nhân sự  | Vừa phải  | Đòi hỏi nhân sự có chuyên môn cao |
-    *Bảng so sánh giữa NFV và hạ tầng mạng truyền thống*
+
+               _Bảng so sánh giữa NFV và hạ tầng mạng truyền thống_
 
 # Lợi ích của NFV
 
